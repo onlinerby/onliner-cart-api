@@ -106,7 +106,6 @@ Content-Type: application/json; charset=utf-8
         "name": "Пользователь Тестовый",
         "first_name": "Пользователь",
         "last_name": "Тестовый",
-        "email": "test@onliner.by",
         "phone": "+375291234567"
     },
     "delivery": {
