@@ -33,7 +33,6 @@ Accept: application/json; charset=utf-8
         "name": "Пользователь Тестовый",
         "first_name": "Пользователь",
         "last_name": "Тестовый",        
-        "email": "test@onliner.by",
         "phone": "+375291234567"
     },
     "delivery": {
@@ -193,7 +192,6 @@ Accept: application/json; charset=utf-8
         "first_name": "Имя",
         "middle_name": "Отчество",
         "last_name": "Фамилия",        
-        "email": "test@onliner.by",
         "phone": "+375291234567"
     },
     "delivery": {
@@ -395,7 +393,6 @@ Accept: application/json; charset=utf-8
         "name": "Пользователь Тестовый",
         "first_name": "Пользователь",
         "last_name": "Тестовый",        
-        "email": "test@onliner.by",
         "phone": "+375291234567"
     },
     "delivery": {
@@ -547,7 +544,6 @@ Accept: application/json; charset=utf-8
         "name": "Пользователь Тестовый",
         "first_name": "Пользователь",
         "last_name": "Тестовый",
-        "email": "test@onliner.by",
         "phone": "+375291234567"
     },
     "delivery": {
@@ -819,7 +815,6 @@ Accept: application/json; charset=utf-8
         "name": "Пользователь Тестовый",
         "first_name": "Пользователь",
         "last_name": "Тестовый",        
-        "email": "test@onliner.by",
         "phone": "+375291234567"
     },
     "delivery": {
@@ -997,7 +992,6 @@ Accept: application/json; charset=utf-8
         "name": "Пользователь Тестовый",
         "first_name": "Пользователь",
         "last_name": "Тестовый",        
-        "email": "test@onliner.by",
         "phone": "+375291234567"
     },
     "delivery": {
@@ -1169,7 +1163,6 @@ Accept: application/json; charset=utf-8
         "name": "Пользователь Тестовый",
         "first_name": "Пользователь",
         "last_name": "Тестовый",        
-        "email": "test@onliner.by",
         "phone": "+375291234567"
     },
     "delivery": {
@@ -1204,6 +1197,7 @@ Accept: application/json; charset=utf-8
     "payment": {
         "type": "cashless",
         "legal_info": {
+            "email": "qz2wa@orders.onliner.by",
             "unp": "123456789",
             "name": "ООО Онлайнер",
             "address": "г. Минск, ул. Тимирязева, 67",
@@ -1364,7 +1358,6 @@ Accept: application/json; charset=utf-8
 | contact.first_name                               | string            | Имя покупателя                                                                                                                                               |
 | contact.last_name                                | string            | Фамилия покупателя                                                                                                                                           |
 | contacts.middle_name                             | string            | Отчество покупателя                                                                                                                                          |
-| contact.email                                    | string            | Контакный e-mail пользователя (Недоступно, если заказ находится в некоторых статусах)                                                                        |
 | contact.phone                                    | string            | Контактный телефон пользователя (Недоступно, если заказ находится в некоторых статусах)                                                                      |
 | delivery.city                                    | string            | Город доставки                                                                                                                                               |
 | delivery.geo_town_id                             | int               | ID населенного пункта из geo api. [Получение детальной информации по id](geo/get_town_by_id.md)                                                              |
@@ -1420,6 +1413,7 @@ Accept: application/json; charset=utf-8
 | payment.type                                     | string            | Способ оплаты, выбранный пользователем (возможные значения: online, cash, terminal, cashless, by_parts, halva, shop_installment, for_national_goods)         |
 | payment.status                                   | string            | Статус онлайн-оплаты                                                                                                                                         |
 | payment.legal_info                               | object/null       | Реквизиты юридического лица. Заполнены только для заказов с оплатой `cashless` (Недоступно, если заказ находится в некоторых статусах)                       |
+| payment.legal_info.email                         | string/null       | Адрес для связи по безналичному платежу. Если почта не указана, возвращается `null`.                                                                         |
 | payment.legal_info.unp                           | string            | УНП организации                                                                                                                                              |
 | payment.legal_info.name                          | string            | Название организации                                                                                                                                         |
 | payment.legal_info.address                       | string            | Юридический адрес организации                                                                                                                                |
